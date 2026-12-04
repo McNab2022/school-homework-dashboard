@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "school": "Källbrinksskolan",
   "timezone": "Europe/Stockholm",
   "kids": [
@@ -228,6 +228,71 @@
       "related_tests": [
         "el-english-matilda"
       ]
+    },
+    {
+      "id": "el-bio-evolution",
+      "date": "2026-12-11",
+      "time": null,
+      "child": "eleanor",
+      "subject": "Biologi",
+      "type": "homework",
+      "title": "Biology hand-in: Evolution assignment",
+      "notes": "Veckobrev wk 49 (4 Dec): Inlämning, Biologi - Evolution inlämningsuppgift due Fri 11 Dec 2026. Details are in Vklass/Classroom.",
+      "title_sv": "Inlämning Biologi: Evolution",
+      "notes_sv": "Veckobrev v.49 (4 dec): Inlämningsuppgift om Evolution, fre 11 dec 2026. Detaljer i Vklass/Classroom.",
+      "week": "50",
+      "optional": false,
+      "on_classroom": false
+    },
+    {
+      "id": "ol-tekniska-museet",
+      "date": "2026-12-16",
+      "time": "09:30",
+      "child": "oliver",
+      "subject": "Klass 4C",
+      "type": "event",
+      "title": "Class trip to Tekniska museet",
+      "notes": "Wed 16 Dec: 4C trip to Tekniska museet with a workshop \"Hallbarhet och konstruktion\" 09:30-10:30, then packed lunch (matsack) and exhibitions before returning to school. Pack a matsack. Source: 4 Dec Veckobrev news (Agneta Lundin).",
+      "title_sv": "Utflykt till Tekniska museet",
+      "notes_sv": "Ons 16 dec: 4C åker till Tekniska museet. Workshop \"Hållbarhet och konstruktion\" 9:30-10:30, sedan matsäck och utställningar innan återfärd till skolan. Ta med matsäck.",
+      "teacher": "Agneta Lundin",
+      "week": "51",
+      "optional": false,
+      "on_classroom": false
+    },
+    {
+      "id": "ol-glosor-v50",
+      "date": "2026-12-07",
+      "time": null,
+      "child": "oliver",
+      "subject": "Engelska",
+      "type": "homework",
+      "title": "Glosor for week 50 (åk 4)",
+      "notes": "4 Dec Veckobrev news: \"Glosor för Åk 4 till vecka 50\" - the word list is on the Vklass news post (custodian login), not in the email. Also a \"Veckobrev inför v.50\" with attachments there.",
+      "title_sv": "Glosor åk 4 till vecka 50",
+      "notes_sv": "Veckobrev 4 dec: glosorna finns i nyheten i Vklass (vårdnadshavarinloggning), inte i mejlet. Veckobrev inför v.50 med bilagor finns också där.",
+      "teacher": "Agneta Lundin",
+      "week": "50",
+      "source_url": "https://custodian.vklass.se/#/Home/News?uid=7536e6c9-e632-40b0-8d02-cc4a532ee1f0",
+      "optional": false,
+      "on_classroom": false
+    },
+    {
+      "id": "ol-fritids-jullov-info",
+      "date": "2026-12-28",
+      "endDate": "2026-12-30",
+      "time": null,
+      "child": "oliver",
+      "subject": "Fritids",
+      "type": "event",
+      "title": "Fritids joins Stenmoskolan 28-30 Dec and 4-5 Jan",
+      "notes": "Fritidshem letter 4 Dec: during parts of jullov fritids merges with Stenmoskolan (28-30 Dec 2026 and 4-5 Jan 2027), at Stenmoskolan premises, possibly with other staff. Note: Alex and kids are in the UK 22-29 Dec.",
+      "title_sv": "Fritids slås ihop med Stenmoskolan",
+      "notes_sv": "Fritidshem 4 dec: 28-30/12-26 och 4-5/1-27 slås fritids ihop med Stenmoskolan (deras lokaler, annan personal möjlig).",
+      "teacher": "Carina Arringe",
+      "source_url": "https://custodian.vklass.se/#/Home/News?uid=bda7d4c1-3fcd-4f39-a53c-3e4c02e5bd6b",
+      "optional": false,
+      "on_classroom": false
     }
   ]
 }
