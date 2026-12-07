@@ -1,27 +1,9 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-04T19:00+01:00",
-      "end": "2026-11-04T20:30+01:00",
-      "summary": "Onsdagsträning - P2016:3",
-      "location": "Glömsta BP",
-      "description": "Samling: 18:55\nUtomhusträning.",
-      "kind": "training",
-      "gathering": "18:55"
-    },
-    {
-      "start": "2026-11-05T18:00+01:00",
-      "end": "2026-11-05T19:00+01:00",
-      "summary": "Torsdagsträning - P2016:3",
-      "location": "Glömsta BP",
-      "description": "Samling: 18:00\nUtomhusträning. Uppvärmning utanför planen.",
-      "kind": "training",
-      "gathering": "18:00"
-    },
     {
       "start": "2026-11-07T08:00+01:00",
       "end": "2026-11-07T09:00+01:00",
@@ -167,13 +149,13 @@
       "gathering": "08:30"
     },
     {
-      "start": "2026-12-06T10:00+01:00",
+      "start": "2026-12-06T10:30+01:00",
       "end": "2026-12-06T12:00+01:00",
       "summary": "Inomhusträning - P2016:3",
       "location": "Flemingsbergshallen",
-      "description": "Samling: 10:00\nOBS SÖNDAG 6 DECEMBER.\n\nInomhusträning med fokus på futsal.\n\nObs, Flemingsbergshallen ovanför Willys i Flemingsberg.\n\nVi önskar svar på kallelse tidigt så vi kan planera.\n\nSvarstid stänger tre timmar innan start. Uteblivet svar = deltar ej.",
+      "description": "Samling: 10:30\nOBS SÖNDAG 6 DECEMBER.\n\nInomhusträning med fokus på futsal.\n\nObs, Flemingsbergshallen ovanför Willys i Flemingsberg.\n\nVi önskar svar på kallelse tidigt så vi kan planera.\n\nSvarstid stänger tre timmar innan start. Uteblivet svar = deltar ej.",
       "kind": "training",
-      "gathering": "10:00"
+      "gathering": "10:30"
     },
     {
       "start": "2026-12-11T19:00+01:00",
@@ -187,20 +169,11 @@
     {
       "start": "2026-12-12T08:00+01:00",
       "end": "2026-12-12T09:00+01:00",
-      "summary": "Match: Huddinge IF P2016:3G - IFK Aspudden-Tellus Gul 1 (Futsal P2016-3)",
-      "location": "Vårbyhallen",
-      "description": "Samling: 07:30\nSerie: Futsal P2016-3\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.\n\nMålvakt:",
+      "summary": "Match: Huddinge IF P2016:3 - IFK Aspudden-Tellus Gul 1 (Futsal P2016-3)",
+      "location": "Vårbyhallen sporthall",
+      "description": "Samling: 07:30\nSerie: Futsal P2016-3\nSista seriematchen för i år.\n\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.",
       "kind": "match",
       "gathering": "07:30"
-    },
-    {
-      "start": "2026-12-12T09:00+01:00",
-      "end": "2026-12-12T10:00+01:00",
-      "summary": "Match: IFK Aspudden-Tellus Röd 1 - Huddinge IF P2016:3 (Futsal P2016-2)",
-      "location": "Telefonplanshallen",
-      "description": "Samling: 08:30\nSerie: Futsal P2016-2\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.\n\nMålvakt:",
-      "kind": "match",
-      "gathering": "08:30"
     },
     {
       "start": "2026-12-19T13:00+01:00",
