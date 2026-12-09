@@ -1,36 +1,9 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-07T08:00+01:00",
-      "end": "2026-11-07T09:00+01:00",
-      "summary": "Match: Sörskogens IF 1 - Huddinge IF P2016:3G (Futsal P2016-3)",
-      "location": "Vårbyhallen sporthall",
-      "description": "Samling: 07:30\nSerie: Futsal P2016-3\nFutsal-serie för de som betalt anmälningsavgiften och varit med på minst en förberedande träning.\n\nInneskor, vattenflaska och matchkläder.\n\nVi fyller på med nya spelare varefter NEJ-svar.",
-      "kind": "match",
-      "gathering": "07:30"
-    },
-    {
-      "start": "2026-11-07T13:00+01:00",
-      "end": "2026-11-07T14:30+01:00",
-      "summary": "Futsalträning - P2016:3",
-      "location": "Glömstahallen sporthall",
-      "description": "Samling: 12:55\nExtra futsalträning. Inneskor krävs.",
-      "kind": "training",
-      "gathering": "12:55"
-    },
-    {
-      "start": "2026-11-08T13:00+01:00",
-      "end": "2026-11-08T14:00+01:00",
-      "summary": "Match: Huddinge IF P2016:3 - IFK Aspudden-Tellus Vit (Futsal P2016-2)",
-      "location": "Vårbyhallen sporthall",
-      "description": "Samling: 12:30\nSerie: Futsal P2016-2\nFutsal-serie för de som betalt anmälningsavgiften och varit med på minst en förberedande träning.\n\nInneskor, vattenflaska och matchkläder.\n\nVi fyller på med nya spelare varefter NEJ-svar.",
-      "kind": "match",
-      "gathering": "12:30"
-    },
     {
       "start": "2026-11-10T18:30+01:00",
       "end": "2026-11-10T20:00+01:00",
@@ -174,6 +147,15 @@
       "description": "Samling: 07:30\nSerie: Futsal P2016-3\nSista seriematchen för i år.\n\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.",
       "kind": "match",
       "gathering": "07:30"
+    },
+    {
+      "start": "2026-12-13T08:30+01:00",
+      "end": "2026-12-13T09:55+01:00",
+      "summary": "Luciaträning - P2016:3",
+      "location": "Glömstahallen sporthall",
+      "description": "Samling: 08:30\nExtraträning med fokus på teknik och futsal. \n\nNågra spelare rotationstränar med P2015 denna dag och får/kan vara med på denna också om man vill.\n\nPå grund av match direkt efter behöver vi sluta cirka 09:55. Vi har hallen från 08:00 för morgonpigga, men träningen startar 08:30 ombytta och klara.\n\nSvar på kallelse i tid krävs för deltagande så vi kan planera övningar.",
+      "kind": "training",
+      "gathering": "08:30"
     },
     {
       "start": "2026-12-19T13:00+01:00",
