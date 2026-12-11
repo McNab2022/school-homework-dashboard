@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-10T18:30+01:00",
-      "end": "2026-11-10T20:00+01:00",
-      "summary": "Tisdagsträning - P2016:3",
-      "location": "Vistaskolans BP",
-      "description": "Samling: 18:25\nUtomhusträning.",
-      "kind": "training",
-      "gathering": "18:25"
-    },
     {
       "start": "2026-11-11T19:00+01:00",
       "end": "2026-11-11T20:30+01:00",
