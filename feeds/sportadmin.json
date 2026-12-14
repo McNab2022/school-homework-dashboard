@@ -1,27 +1,9 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-11T19:00+01:00",
-      "end": "2026-11-11T20:30+01:00",
-      "summary": "Onsdagsträning - P2016:3",
-      "location": "Glömsta BP",
-      "description": "Samling: 18:55\nUtomhusträning.",
-      "kind": "training",
-      "gathering": "18:55"
-    },
-    {
-      "start": "2026-11-12T18:00+01:00",
-      "end": "2026-11-12T19:00+01:00",
-      "summary": "Torsdagsträning - P2016:3",
-      "location": "Glömsta BP",
-      "description": "Samling: 17:45\nUtomhusträning. Uppvärmning utanför planen.",
-      "kind": "training",
-      "gathering": "17:45"
-    },
     {
       "start": "2026-11-14T10:00+01:00",
       "end": "2026-11-14T11:00+01:00",
@@ -122,13 +104,13 @@
       "gathering": "10:30"
     },
     {
-      "start": "2026-12-11T19:00+01:00",
-      "end": "2026-12-11T20:30+01:00",
+      "start": "2026-12-11T18:30+01:00",
+      "end": "2026-12-11T20:00+01:00",
       "summary": "Inomhusträning - P2016:3",
       "location": "Balingsnässkolans gymnastiksal",
-      "description": "Samling: 19:00\nVi önskar svar på kallelse tidigt så vi kan planera.\n\nSvarstid stänger tre timmar innan start. Uteblivet svar = deltar ej.",
+      "description": "Samling: 18:30\nVi önskar svar på kallelse tidigt så vi kan planera.\n\nSvarstid stänger tre timmar innan start. Uteblivet svar = deltar ej.",
       "kind": "training",
-      "gathering": "19:00"
+      "gathering": "18:30"
     },
     {
       "start": "2026-12-12T08:00+01:00",
@@ -149,27 +131,90 @@
       "gathering": "08:30"
     },
     {
-      "start": "2026-12-19T13:00+01:00",
-      "end": "2026-12-19T15:00+01:00",
+      "start": "2026-12-19T12:30+01:00",
+      "end": "2026-12-19T14:30+01:00",
       "summary": "Inomhusträning - P2016:3",
       "location": "Vårbyhallen sporthall",
-      "description": "Samling: 13:00",
+      "description": "Samling: 12:30\nInomhusträning.",
+      "kind": "training",
+      "gathering": "12:30"
+    },
+    {
+      "start": "2026-12-20T15:00+01:00",
+      "end": "2026-12-20T16:15+01:00",
+      "summary": "Match: Stuvsta IF - Huddinge IF P2016:3",
+      "location": "Fleminghallen A",
+      "description": "Samling: 14:30\nTräningsmatch nivå svår. Vi fyller på med spelare varefter vi får NEJ-svar.\n\nEventuellt delar vi på domar- och hallkostnad. Tas från lagkassan.\n\nFleminghallen ligger ovanför ICA Maxi i Flemingsberg/Visättra.",
+      "kind": "match",
+      "gathering": "14:30"
+    },
+    {
+      "start": "2026-12-29T13:00+01:00",
+      "end": "2026-12-29T15:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Huddingehallen A",
+      "description": "Samling: 13:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
       "kind": "training",
       "gathering": "13:00"
     },
     {
-      "start": "2026-12-20T11:30+01:00",
-      "end": "2026-12-20T13:00+01:00",
-      "summary": "Inomhusträning - P2016:3",
-      "location": "Tomtbergahallen A",
-      "description": "Samling: 11:20",
+      "start": "2026-12-30T15:00+01:00",
+      "end": "2026-12-30T17:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Huddingehallen A",
+      "description": "Samling: 15:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
       "kind": "training",
-      "gathering": "11:20"
+      "gathering": "15:00"
+    },
+    {
+      "start": "2027-01-03T08:00+01:00",
+      "end": "2027-01-03T17:00+01:00",
+      "summary": "Cup Nackasjuan - P2016:3",
+      "location": "Tältet Nacka IP",
+      "description": "Samling: 08:00\nOBS: Söndag 3 januari.\n\nCup 7v7 utomhus i tältet på Nacka IP. Nivå M+ till S.\n\nVi kallar efter nivå och/eller närvaro samt fyller på varefter vi får NEJ-svar. Maximalt tio spelare för att inte ha för många avbytare i kylan.\n\nExakta speltider när cupens anmälningstid löpt ut.\n\nCupen kostar 800 kr som antingen delas på de som spelar, alternativt från lagkassan.\n\nOm ni vet att ni inte kan, svara NEJ så snart som möjligt.",
+      "kind": "other",
+      "gathering": "08:00"
+    },
+    {
+      "start": "2027-01-05T13:00+01:00",
+      "end": "2027-01-05T15:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Huddingehallen A",
+      "description": "Samling: 13:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
+      "kind": "training",
+      "gathering": "13:00"
+    },
+    {
+      "start": "2027-01-07T13:00+01:00",
+      "end": "2027-01-07T15:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Huddingehallen A",
+      "description": "Samling: 13:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
+      "kind": "training",
+      "gathering": "13:00"
+    },
+    {
+      "start": "2027-01-09T10:00+01:00",
+      "end": "2027-01-09T12:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Vårbyhallen sporthall",
+      "description": "Samling: 10:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
+      "kind": "training",
+      "gathering": "10:00"
+    },
+    {
+      "start": "2027-01-15T18:30+01:00",
+      "end": "2027-01-15T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
     },
     {
       "start": "2027-01-16T10:00+01:00",
       "end": "2027-01-16T11:00+01:00",
-      "summary": "Match: Högalids IF - Huddinge IF P2016:3G (Futsal P2016-3)",
+      "summary": "Match: Högalids IF - Huddinge IF P2016:3 (Futsal P2016-3)",
       "location": "Bredängshallen",
       "description": "Samling: 09:30\nSerie: Futsal P2016-3",
       "kind": "match",
@@ -180,7 +225,7 @@
       "end": "2027-01-17T14:00+01:00",
       "summary": "Match: Huddinge IF P2016:3 - Stureby SK Blå (Futsal P2016-2)",
       "location": "Vårbyhallen",
-      "description": "Samling: 12:30\nSerie: Futsal P2016-2\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.\n\nMålvakt:",
+      "description": "Samling: 12:30\nSerie: Futsal P2016-2\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.",
       "kind": "match",
       "gathering": "12:30"
     },
@@ -203,9 +248,18 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-01-22T18:30+01:00",
+      "end": "2027-01-22T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-01-23T15:00+01:00",
       "end": "2027-01-23T16:00+01:00",
-      "summary": "Match: Huddinge IF P2016:3G - Stureby SK Vit (Futsal P2016-3)",
+      "summary": "Match: Huddinge IF P2016:3 - Stureby SK Vit (Futsal P2016-3)",
       "location": "Vårbyhallen",
       "description": "Samling: 14:30\nSerie: Futsal P2016-3",
       "kind": "match",
@@ -239,6 +293,15 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-01-29T18:30+01:00",
+      "end": "2027-01-29T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-01-30T08:00+01:00",
       "end": "2027-01-30T09:00+01:00",
       "summary": "Match: Huddinge IF P2016:3 - Bagarmossen Kärrtorp BK Svart 2 (Futsal P2016-2)",
@@ -250,7 +313,7 @@
     {
       "start": "2027-01-30T09:00+01:00",
       "end": "2027-01-30T10:00+01:00",
-      "summary": "Match: Huddinge IF P2016:3G - Årsta FF 4 (Futsal P2016-3)",
+      "summary": "Match: Huddinge IF P2016:3 - Årsta FF 4 (Futsal P2016-3)",
       "location": "Vårbyhallen",
       "description": "Samling: 08:30\nSerie: Futsal P2016-3",
       "kind": "match",
@@ -273,6 +336,15 @@
       "description": "Samling: 17:45\nTräning utomhus - Funktionella kläder som motsvarar väder.\n\nVi tränar på yta 2.\n\nUppvärmning sker utanför planen från 18:00. Plantid från 18:15.\n\nAll avanmälan sker via NEJ-svar i app, ej What'sApp. Har man inte svarat före 17:45 räknar vi med att spelare inte deltar.",
       "kind": "training",
       "gathering": "17:45"
+    },
+    {
+      "start": "2027-02-05T18:30+01:00",
+      "end": "2027-02-05T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
     },
     {
       "start": "2027-02-06T12:00+01:00",
@@ -311,6 +383,15 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-02-12T18:30+01:00",
+      "end": "2027-02-12T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-02-14T13:00+01:00",
       "end": "2027-02-14T14:00+01:00",
       "summary": "Match: Spånga IS FK 6 - Huddinge IF P2016:3 (Futsal P2016-2)",
@@ -345,6 +426,15 @@
       "description": "Samling: 17:45\nTräning utomhus - Funktionella kläder som motsvarar väder.\n\nVi tränar på yta 2.\n\nUppvärmning sker utanför planen från 18:00. Plantid från 18:15.\n\nAll avanmälan sker via NEJ-svar i app, ej What'sApp. Har man inte svarat före 17:45 räknar vi med att spelare inte deltar.",
       "kind": "training",
       "gathering": "17:45"
+    },
+    {
+      "start": "2027-02-19T18:30+01:00",
+      "end": "2027-02-19T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
     },
     {
       "start": "2027-02-20T09:00+01:00",
@@ -383,6 +473,15 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-02-26T18:30+01:00",
+      "end": "2027-02-26T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-03-02T17:00+01:00",
       "end": "2027-03-02T18:15+01:00",
       "summary": "Utomhusträning - P2016:3",
@@ -399,6 +498,15 @@
       "description": "Samling: 17:45\nTräning utomhus - Funktionella kläder som motsvarar väder.\n\nVi tränar på yta 2.\n\nUppvärmning sker utanför planen från 18:00. Plantid från 18:15.\n\nAll avanmälan sker via NEJ-svar i app, ej What'sApp. Har man inte svarat före 17:45 räknar vi med att spelare inte deltar.",
       "kind": "training",
       "gathering": "17:45"
+    },
+    {
+      "start": "2027-03-05T18:30+01:00",
+      "end": "2027-03-05T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
     },
     {
       "start": "2027-03-09T17:00+01:00",
@@ -419,6 +527,15 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-03-12T18:30+01:00",
+      "end": "2027-03-12T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-03-16T17:00+01:00",
       "end": "2027-03-16T18:15+01:00",
       "summary": "Utomhusträning - P2016:3",
@@ -437,6 +554,15 @@
       "gathering": "17:45"
     },
     {
+      "start": "2027-03-19T18:30+01:00",
+      "end": "2027-03-19T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
+    },
+    {
       "start": "2027-03-23T17:00+01:00",
       "end": "2027-03-23T18:15+01:00",
       "summary": "Utomhusträning - P2016:3",
@@ -453,6 +579,15 @@
       "description": "Samling: 17:45\nTräning utomhus - Funktionella kläder som motsvarar väder.\n\nVi tränar på yta 2.\n\nUppvärmning sker utanför planen från 18:00. Plantid från 18:15.\n\nAll avanmälan sker via NEJ-svar i app, ej What'sApp. Har man inte svarat före 17:45 räknar vi med att spelare inte deltar.",
       "kind": "training",
       "gathering": "17:45"
+    },
+    {
+      "start": "2027-03-26T18:30+01:00",
+      "end": "2027-03-26T20:00+01:00",
+      "summary": "Träning - P2016:3",
+      "location": "Balingsnässkolans gymnastiksal",
+      "description": "Samling: 18:30\nTräning genomförs endast om kallelse skickas innan.\n\nSvara i tid för att underlätta planering. Ev. återbud direkt till anmälda ledare.",
+      "kind": "training",
+      "gathering": "18:30"
     }
   ]
 }
