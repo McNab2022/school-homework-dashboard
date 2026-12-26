@@ -1,45 +1,9 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-26",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-17T18:30+01:00",
-      "end": "2026-11-17T20:00+01:00",
-      "summary": "Tisdagsträning - P2016:3",
-      "location": "Vistaskolans BP",
-      "description": "Samling: 18:25\nUtomhusträning.",
-      "kind": "training",
-      "gathering": "18:25"
-    },
-    {
-      "start": "2026-11-19T18:00+01:00",
-      "end": "2026-11-19T19:00+01:00",
-      "summary": "Torsdagsträning - P2016:3",
-      "location": "Glömsta BP",
-      "description": "Samling: 18:00\nUtomhusträning. Uppvärmning utanför planen.",
-      "kind": "training",
-      "gathering": "18:00"
-    },
-    {
-      "start": "2026-11-21T09:00+01:00",
-      "end": "2026-11-21T10:00+01:00",
-      "summary": "Match: Huddinge IF P2016:3 - Stuvsta IF 1:1 (Futsal P2016-2)",
-      "location": "Vårbyhallen",
-      "description": "Samling: 08:30\nSerie: Futsal P2016-2\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.",
-      "kind": "match",
-      "gathering": "08:30"
-    },
-    {
-      "start": "2026-11-22T17:00+01:00",
-      "end": "2026-11-22T18:00+01:00",
-      "summary": "Match: Skogås-Trångsunds FF Blå - Huddinge IF P2016:3 (Futsal P2016-3)",
-      "location": "Skogåshallen",
-      "description": "Samling: 16:30\nSerie: Futsal P2016-3\nFutsal-serie för spelare som anmält sig och betalat avgiften.\n\nUtrustning för inomhus.",
-      "kind": "match",
-      "gathering": "16:30"
-    },
     {
       "start": "2026-11-27T19:00+01:00",
       "end": "2026-11-27T20:30+01:00",
@@ -135,7 +99,7 @@
       "end": "2026-12-29T15:00+01:00",
       "summary": "Träning - P2016:3",
       "location": "Huddingehallen A",
-      "description": "Samling: 13:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
+      "description": "Samling: 13:00\nTräning under lovet.\n\nHuddingehallen - Övervåningen i simhallen.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare. Vi behöver vara minst en ledare för att kunna genomföra träningen.",
       "kind": "training",
       "gathering": "13:00"
     },
@@ -144,18 +108,18 @@
       "end": "2026-12-30T17:00+01:00",
       "summary": "Träning - P2016:3",
       "location": "Huddingehallen A",
-      "description": "Samling: 15:00\nTräning under lovet.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare.",
+      "description": "Samling: 15:00\nTräning under lovet.\n\nHuddingehallen - Övervåningen i simhallen.\n\nSvara gärna så snart som möjligt så vi ser att vi får ihop ledare och spelare. Vi behöver vara minst en ledare för att kunna genomföra träningen.",
       "kind": "training",
       "gathering": "15:00"
     },
     {
-      "start": "2027-01-03T08:00+01:00",
-      "end": "2027-01-03T17:00+01:00",
+      "start": "2027-01-03T10:45+01:00",
+      "end": "2027-01-03T14:30+01:00",
       "summary": "Cup Nackasjuan - P2016:3",
       "location": "Tältet Nacka IP",
-      "description": "Samling: 08:00\nOBS: Söndag 3 januari.\n\nCup 7v7 utomhus i tältet på Nacka IP. Nivå M+ till S.\n\nVi kallar efter nivå och/eller närvaro samt fyller på varefter vi får NEJ-svar. Maximalt tio spelare för att inte ha för många avbytare i kylan.\n\nExakta speltider när cupens anmälningstid löpt ut.\n\nCupen kostar 800 kr som antingen delas på de som spelar, alternativt från lagkassan.\n\nOm ni vet att ni inte kan, svara NEJ så snart som möjligt.",
+      "description": "Samling: 10:45\nUppdaterad med spelschema:\n\n11:30, IK Viljan Strängnäs\n12:00, Skå IK\n13:30, IFK Haninge\n14:00, Syrianska FC\n\nSamling 10:45 redo för uppvärmning. Alla våra matcher är på de två planerna längst in i tältet.\n\n---\n\nOBS: Söndag 3 januari.\n\nCup 7v7 utomhus i tältet på Nacka IP. Nivå M+ till S.\n\nVi kallar efter nivå och/eller närvaro samt fyller på varefter vi får NEJ-svar. Maximalt tio spelare för att inte ha för många avbytare i kylan.\n\nExakta speltider när cupens anmälningstid löpt ut.\n\nCupen kostar 800 kr som antingen delas på de som spelar, alternativt från lagkassan.\n\nOm ni vet att ni inte kan, svara NEJ så snart som möjligt.",
       "kind": "other",
-      "gathering": "08:00"
+      "gathering": "10:45"
     },
     {
       "start": "2027-01-05T13:00+01:00",
