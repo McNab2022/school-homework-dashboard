@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-27T19:00+01:00",
-      "end": "2026-11-27T20:30+01:00",
-      "summary": "Inomhusträning - P2016:3",
-      "location": "Balingsnässkolans gymnastiksal",
-      "description": "Samling: 19:00\nVi har hallen till 21 för de som orkar.\n\nSpelare som har tidig match lördag morgon kan prioritera den före träning.",
-      "kind": "training",
-      "gathering": "19:00"
-    },
     {
       "start": "2026-11-29T11:00+01:00",
       "end": "2026-11-29T12:30+01:00",
