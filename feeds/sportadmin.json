@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "timezone": "Europe/Stockholm",
   "source": "https://portalweb.sportadmin.se/webcal?id=f619c1f3-826c-4bd7-a8c8-a344b3470d48",
   "calendarName": "Sportadmin Huddinge Idrottsförening",
   "events": [
-    {
-      "start": "2026-11-29T11:00+01:00",
-      "end": "2026-11-29T12:30+01:00",
-      "summary": "Träning - P2016:3",
-      "location": "Snättringeskolans gymnastiksal",
-      "description": "Samling: 11:00\nLiten hall = fokus på teknik.\n\nEndast spelare och ledare i hallen.\n\nKallelse stänger söndag 09:00.",
-      "kind": "training",
-      "gathering": "11:00"
-    },
     {
       "start": "2026-12-04T19:00+01:00",
       "end": "2026-12-04T20:30+01:00",
