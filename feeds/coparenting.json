@@ -581,12 +581,30 @@
     },
     {
       "start": "2027-02-15",
+      "end": "2027-02-21",
+      "endExclusive": "2027-02-22",
+      "parent": "anna-karin",
+      "label": "Anna-Karin",
+      "days": 7,
+      "summary": "👩 Anna-Karin (7 days)"
+    },
+    {
+      "start": "2027-02-22",
+      "end": "2027-02-28",
+      "endExclusive": "2027-03-01",
+      "parent": "alex",
+      "label": "Alex",
+      "days": 7,
+      "summary": "👨 Alex (7 days)"
+    },
+    {
+      "start": "2027-03-01",
       "end": "2027-03-07",
       "endExclusive": "2027-03-08",
       "parent": "anna-karin",
       "label": "Anna-Karin",
-      "days": 21,
-      "summary": "👩 Anna-Karin (21 days)"
+      "days": 7,
+      "summary": "👩 Anna-Karin (7 days)"
     },
     {
       "start": "2027-03-08",
