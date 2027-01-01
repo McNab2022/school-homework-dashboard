@@ -626,21 +626,21 @@
     },
     {
       "start": "2027-03-22",
-      "end": "2027-03-28",
-      "endExclusive": "2027-03-29",
+      "end": "2027-04-03",
+      "endExclusive": "2027-04-04",
       "parent": "alex",
       "label": "Alex",
-      "days": 7,
-      "summary": "👨 Alex (7 days)"
+      "days": 13,
+      "summary": "👨 Alex (13 days)"
     },
     {
-      "start": "2027-03-29",
+      "start": "2027-04-04",
       "end": "2027-04-04",
       "endExclusive": "2027-04-05",
       "parent": "anna-karin",
       "label": "Anna-Karin",
-      "days": 7,
-      "summary": "👩 Anna-Karin (7 days)"
+      "days": 1,
+      "summary": "👩 Anna-Karin"
     },
     {
       "start": "2027-04-05",
@@ -779,30 +779,30 @@
     },
     {
       "start": "2027-07-19",
-      "end": "2027-07-25",
-      "endExclusive": "2027-07-26",
+      "end": "2027-07-23",
+      "endExclusive": "2027-07-24",
       "parent": "anna-karin",
       "label": "Anna-Karin",
-      "days": 7,
-      "summary": "👩 Anna-Karin (7 days)"
+      "days": 5,
+      "summary": "👩 Anna-Karin (5 days)"
     },
     {
-      "start": "2027-07-26",
-      "end": "2027-08-01",
-      "endExclusive": "2027-08-02",
+      "start": "2027-07-24",
+      "end": "2027-08-07",
+      "endExclusive": "2027-08-08",
       "parent": "alex",
       "label": "Alex",
-      "days": 7,
-      "summary": "👨 Alex (7 days)"
+      "days": 15,
+      "summary": "👨 Alex (15 days)"
     },
     {
-      "start": "2027-08-02",
+      "start": "2027-08-08",
       "end": "2027-08-08",
       "endExclusive": "2027-08-09",
       "parent": "anna-karin",
       "label": "Anna-Karin",
-      "days": 7,
-      "summary": "👩 Anna-Karin (7 days)"
+      "days": 1,
+      "summary": "👩 Anna-Karin"
     },
     {
       "start": "2027-08-09",
